@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+venv/
+.env
+
+# Local Storage Bucket
+backend/data_bucket/
+
+# Node
+node_modules/
+.next/
+dist/
+.env.local
